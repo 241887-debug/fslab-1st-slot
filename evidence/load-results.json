@@ -1,0 +1,42 @@
+[
+  {
+    "label": "healthy",
+    "operations": 1000,
+    "concurrency": 20,
+    "seconds": 3.523,
+    "throughput": 283.8489923360772,
+    "p50ms": 62.52008100000057,
+    "p95ms": 173.24706400000014,
+    "errors": [],
+    "nodes": {
+      "east": 500,
+      "west": 500
+    },
+    "acceptedDecisions": 100,
+    "redundancyLostSeconds": 0,
+    "healthAfter": {
+      "west": 10,
+      "east": 10
+    }
+  },
+  {
+    "label": "interrupted",
+    "operations": 1000,
+    "concurrency": 20,
+    "seconds": 3.227,
+    "throughput": 309.88534242330337,
+    "p50ms": 60.47351999999955,
+    "p95ms": 125.4548939999986,
+    "errors": [],
+    "nodes": {
+      "east": 851,
+      "west": 149
+    },
+    "acceptedDecisions": 100,
+    "redundancyLostSeconds": 1.044,
+    "healthAfter": {
+      "east": 10,
+      "west": 10
+    }
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "campaign": "meridian",
+  "version": 4,
+  "phase": "Live",
+  "sites": [
+    "Bannu",
+    "Dadu",
+    "Gul",
+    "Jhelum",
+    "Kaghan"
+  ],
+  "reports": [
+    {
+      "station": "Bannu",
+      "kind": "MISS",
+      "revision": 1
+    },
+    {
+      "station": "Dadu",
+      "kind": "HIT",
+      "revision": 1,
+      "start": -1490,
+      "end": 10
+    }
+  ],
+  "posterior": [
+    {
+      "id": "H4",
+      "centre": 0,
+      "radius": 10,
+      "weight": 22,
+      "log": 3.048137038723277,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.9775530599495109
+        }
+      ],
+      "p": 0.6014275164352904
+    },
+    {
+      "id": "H1",
+      "centre": -7,
+      "radius": 6,
+      "weight": 12,
+      "log": 2.4395012351529615,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.9751122296088287
+        }
+      ],
+      "p": 0.32723226847633735
+    },
+    {
+      "id": "H3",
+      "centre": -2,
+      "radius": 7,
+      "weight": 18,
+      "log": 0.6124413432611253,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.10458786919901349
+        }
+      ],
+      "p": 0.05264705639087662
+    },
+    {
+      "id": "H5",
+      "centre": 2,
+      "radius": 8,
+      "weight": 14,
+      "log": -1.293168383130407,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.02
+        }
+      ],
+      "p": 0.007830298263046284
+    },
+    {
+      "id": "H6",
+      "centre": 6,
+      "radius": 7,
+      "weight": 11,
+      "log": -1.5343304399472948,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.02
+        }
+      ],
+      "p": 0.006152377206679228
+    },
+    {
+      "id": "H7",
+      "centre": 8,
+      "radius": 6,
+      "weight": 7,
+      "log": -1.9863155636903522,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.02
+        }
+      ],
+      "p": 0.0039151491315231445
+    },
+    {
+      "id": "H2",
+      "centre": -5,
+      "radius": 9,
+      "weight": 16,
+      "log": -3.5801619905058844,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.08709744694533458
+        }
+      ],
+      "p": 0.0007953340962470198
+    }
+  ]
+}

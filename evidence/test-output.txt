@@ -1,0 +1,170 @@
+
+> umbra-observatory@1.0.0 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: seeded catalogue 1 matches independent optimum
+ok 1 - seeded catalogue 1 matches independent optimum
+  ---
+  duration_ms: 9.401326
+  type: 'test'
+  ...
+# Subtest: seeded catalogue 2 matches independent optimum
+ok 2 - seeded catalogue 2 matches independent optimum
+  ---
+  duration_ms: 71.618486
+  type: 'test'
+  ...
+# Subtest: seeded catalogue 3 matches independent optimum
+ok 3 - seeded catalogue 3 matches independent optimum
+  ---
+  duration_ms: 17.028244
+  type: 'test'
+  ...
+# Subtest: MISS against a contact at zero ms
+ok 4 - MISS against a contact at zero ms
+  ---
+  duration_ms: 0.535346
+  type: 'test'
+  ...
+# Subtest: identical disks share support, ordered by identifier
+ok 5 - identical disks share support, ordered by identifier
+  ---
+  duration_ms: 0.755833
+  type: 'test'
+  ...
+# Subtest: equal scores prefer lower cost
+ok 6 - equal scores prefer lower cost
+  ---
+  duration_ms: 4.227346
+  type: 'test'
+  ...
+# Subtest: tangent is a miss
+ok 7 - tangent is a miss
+  ---
+  duration_ms: 0.857413
+  type: 'test'
+  ...
+# Subtest: same zone counts only the best forecast
+ok 8 - same zone counts only the best forecast
+  ---
+  duration_ms: 0.724357
+  type: 'test'
+  ...
+# Subtest: optimum matches bitmask enumeration
+ok 9 - optimum matches bitmask enumeration
+  ---
+  duration_ms: 57.655254
+  type: 'test'
+  ...
+# Subtest: clock offset is subtracted
+ok 10 - clock offset is subtracted
+  ---
+  duration_ms: 0.557083
+  type: 'test'
+  ...
+# Subtest: extreme evidence stays finite
+ok 11 - extreme evidence stays finite
+  ---
+  duration_ms: 0.258759
+  type: 'test'
+  ...
+# Subtest: cloud keeps the prior
+ok 12 - cloud keeps the prior
+  ---
+  duration_ms: 0.151851
+  type: 'test'
+  ...
+# Subtest: revision cannot skip
+ok 13 - revision cannot skip
+  ---
+  duration_ms: 0.657307
+  type: 'test'
+  ...
+# Subtest: zero length hit rejected
+ok 14 - zero length hit rejected
+  ---
+  duration_ms: 0.233182
+  type: 'test'
+  ...
+# Subtest: miss cannot carry contacts
+ok 15 - miss cannot carry contacts
+  ---
+  duration_ms: 0.362563
+  type: 'test'
+  ...
+# Subtest: foreign field rejected
+ok 16 - foreign field rejected
+  ---
+  duration_ms: 0.352711
+  type: 'test'
+  ...
+# Subtest: seal waits for every site
+ok 17 - seal waits for every site
+  ---
+  duration_ms: 0.317166
+  type: 'test'
+  ...
+# Subtest: analyst cannot write
+ok 18 - analyst cannot write
+  ---
+  duration_ms: 0.141908
+  type: 'test'
+  ...
+# Subtest: retries, key reuse, history and stale writes
+ok 19 - retries, key reuse, history and stale writes
+  ---
+  duration_ms: 528.456559
+  type: 'test'
+  ...
+# Subtest: central transit
+ok 20 - central transit
+  ---
+  duration_ms: 1.142811
+  type: 'test'
+  ...
+# Subtest: outside disk
+ok 21 - outside disk
+  ---
+  duration_ms: 0.187113
+  type: 'test'
+  ...
+# Subtest: forecast range
+ok 22 - forecast range
+  ---
+  duration_ms: 0.202676
+  type: 'test'
+  ...
+# Subtest: initial distribution
+ok 23 - initial distribution
+  ---
+  duration_ms: 0.957368
+  type: 'test'
+  ...
+# Subtest: plan budget
+ok 24 - plan budget
+  ---
+  duration_ms: 41.785053
+  type: 'test'
+  ...
+# Subtest: draft keeps previous state
+ok 25 - draft keeps previous state
+  ---
+  duration_ms: 0.455999
+  type: 'test'
+  ...
+# Subtest: duplicate site
+ok 26 - duplicate site
+  ---
+  duration_ms: 0.547979
+  type: 'test'
+  ...
+1..26
+# tests 26
+# suites 0
+# pass 26
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1392.673074

@@ -1,0 +1,19 @@
+                                                                  QUERY PLAN                                                                   
+-----------------------------------------------------------------------------------------------------------------------------------------------
+ Sort  (cost=281.02..281.26 rows=94 width=34) (actual time=0.394..0.399 rows=100 loops=1)
+   Sort Key: version
+   Sort Method: quicksort  Memory: 31kB
+   Buffers: shared hit=106
+   ->  Bitmap Heap Scan on decision  (cost=5.15..277.94 rows=94 width=34) (actual time=0.050..0.366 rows=100 loops=1)
+         Recheck Cond: ((campaign)::text = 'syn500'::text)
+         Heap Blocks: exact=100
+         Buffers: shared hit=103
+         ->  Bitmap Index Scan on decision_campaign_version_key  (cost=0.00..5.12 rows=94 width=0) (actual time=0.034..0.034 rows=100 loops=1)
+               Index Cond: ((campaign)::text = 'syn500'::text)
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=123
+ Planning Time: 0.372 ms
+ Execution Time: 0.442 ms
+(15 rows)
+

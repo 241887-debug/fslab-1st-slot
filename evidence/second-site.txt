@@ -1,0 +1,8 @@
+Second site in zone Z
+  First score 0.211028
+  Second score 0.179908
+  First+Second score 0.300982
+Second site in zone Y
+  First score 0.211028
+  Second score 0.179908
+  First+Second score 0.305513

@@ -1,0 +1,414 @@
+[
+  {
+    "seq": 1,
+    "campaign": "meridian",
+    "version": 1,
+    "actor": "director",
+    "key": "a7963c47-fab2-43b6-aca2-6652b3c6037d",
+    "command": {
+      "key": "a7963c47-fab2-43b6-aca2-6652b3c6037d",
+      "version": 0,
+      "action": "plan",
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ]
+    },
+    "snapshot": {
+      "phase": "Draft",
+      "version": 1,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": []
+    },
+    "at": "2026-12-31T08:24:12.815Z"
+  },
+  {
+    "seq": 2,
+    "campaign": "meridian",
+    "version": 2,
+    "actor": "director",
+    "key": "d4a2e8eb-f2ad-43f9-87a1-6ad1f1fa2a09",
+    "command": {
+      "key": "d4a2e8eb-f2ad-43f9-87a1-6ad1f1fa2a09",
+      "version": 1,
+      "action": "lock"
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 2,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": []
+    },
+    "at": "2026-12-31T08:24:12.849Z"
+  },
+  {
+    "seq": 3,
+    "campaign": "meridian",
+    "version": 3,
+    "actor": "observer",
+    "key": "947edc06-663c-4a6d-8a96-c5ea21f00662",
+    "command": {
+      "key": "947edc06-663c-4a6d-8a96-c5ea21f00662",
+      "version": 2,
+      "action": "report",
+      "station": "Bannu",
+      "kind": "MISS",
+      "revision": 1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 3,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        }
+      ]
+    },
+    "at": "2026-12-31T08:24:12.864Z"
+  },
+  {
+    "seq": 4,
+    "campaign": "meridian",
+    "version": 4,
+    "actor": "observer",
+    "key": "7d592450-6d60-447a-99e7-cafa513d4b9f",
+    "command": {
+      "key": "7d592450-6d60-447a-99e7-cafa513d4b9f",
+      "version": 3,
+      "action": "report",
+      "station": "Dadu",
+      "kind": "HIT",
+      "revision": 1,
+      "start": -1490,
+      "end": 10
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 4,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Dadu",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -1490,
+          "end": 10
+        }
+      ]
+    },
+    "at": "2026-12-31T08:24:12.879Z"
+  },
+  {
+    "seq": 5,
+    "campaign": "meridian",
+    "version": 5,
+    "actor": "observer",
+    "key": "92909822-0880-47aa-bace-39d419fd3fda",
+    "command": {
+      "key": "92909822-0880-47aa-bace-39d419fd3fda",
+      "version": 4,
+      "action": "report",
+      "station": "Gul",
+      "kind": "CLOUD",
+      "revision": 1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 5,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Dadu",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -1490,
+          "end": 10
+        },
+        {
+          "station": "Gul",
+          "kind": "CLOUD",
+          "revision": 1
+        }
+      ]
+    },
+    "at": "2026-12-31T08:24:12.887Z"
+  },
+  {
+    "seq": 6,
+    "campaign": "meridian",
+    "version": 6,
+    "actor": "observer",
+    "key": "22cd4bb5-4079-4e81-91c9-2faaf991dbc9",
+    "command": {
+      "key": "22cd4bb5-4079-4e81-91c9-2faaf991dbc9",
+      "version": 5,
+      "action": "report",
+      "station": "Jhelum",
+      "kind": "HIT",
+      "revision": 1,
+      "start": -140,
+      "end": 1340
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 6,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Dadu",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -1490,
+          "end": 10
+        },
+        {
+          "station": "Gul",
+          "kind": "CLOUD",
+          "revision": 1
+        },
+        {
+          "station": "Jhelum",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -140,
+          "end": 1340
+        }
+      ]
+    },
+    "at": "2026-12-31T08:24:12.895Z"
+  },
+  {
+    "seq": 7,
+    "campaign": "meridian",
+    "version": 7,
+    "actor": "observer",
+    "key": "86473e01-88a6-4b27-8cab-f872f13a3f9d",
+    "command": {
+      "key": "86473e01-88a6-4b27-8cab-f872f13a3f9d",
+      "version": 6,
+      "action": "report",
+      "station": "Kaghan",
+      "kind": "MISS",
+      "revision": 1
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 7,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Dadu",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -1490,
+          "end": 10
+        },
+        {
+          "station": "Gul",
+          "kind": "CLOUD",
+          "revision": 1
+        },
+        {
+          "station": "Jhelum",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -140,
+          "end": 1340
+        },
+        {
+          "station": "Kaghan",
+          "kind": "MISS",
+          "revision": 1
+        }
+      ]
+    },
+    "at": "2026-12-31T08:24:12.908Z"
+  },
+  {
+    "seq": 8,
+    "campaign": "meridian",
+    "version": 8,
+    "actor": "observer",
+    "key": "6b8ac528-d2c7-4381-a9d5-7767d2cd25c2",
+    "command": {
+      "key": "6b8ac528-d2c7-4381-a9d5-7767d2cd25c2",
+      "version": 7,
+      "action": "report",
+      "station": "Gul",
+      "kind": "HIT",
+      "revision": 2,
+      "start": -1325,
+      "end": 1175
+    },
+    "snapshot": {
+      "phase": "Live",
+      "version": 8,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Dadu",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -1490,
+          "end": 10
+        },
+        {
+          "station": "Jhelum",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -140,
+          "end": 1340
+        },
+        {
+          "station": "Kaghan",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Gul",
+          "kind": "HIT",
+          "revision": 2,
+          "start": -1325,
+          "end": 1175
+        }
+      ]
+    },
+    "at": "2026-12-31T08:24:12.916Z"
+  },
+  {
+    "seq": 9,
+    "campaign": "meridian",
+    "version": 9,
+    "actor": "director",
+    "key": "555a63eb-3554-4ee5-a5b8-d8bad7010def",
+    "command": {
+      "key": "555a63eb-3554-4ee5-a5b8-d8bad7010def",
+      "version": 8,
+      "action": "seal"
+    },
+    "snapshot": {
+      "phase": "Sealed",
+      "version": 9,
+      "sites": [
+        "Bannu",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "reports": [
+        {
+          "station": "Bannu",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Dadu",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -1490,
+          "end": 10
+        },
+        {
+          "station": "Jhelum",
+          "kind": "HIT",
+          "revision": 1,
+          "start": -140,
+          "end": 1340
+        },
+        {
+          "station": "Kaghan",
+          "kind": "MISS",
+          "revision": 1
+        },
+        {
+          "station": "Gul",
+          "kind": "HIT",
+          "revision": 2,
+          "start": -1325,
+          "end": 1175
+        }
+      ]
+    },
+    "at": "2026-12-31T08:24:12.929Z"
+  }
+]

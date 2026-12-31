@@ -1,0 +1,6 @@
+{
+  id: 'trial-1798707595172',
+  phase: 'Sealed',
+  entries: 8,
+  sites: [ 'Bannu', 'Chitral', 'Dadu', 'Jhelum', 'Kaghan' ]
+}

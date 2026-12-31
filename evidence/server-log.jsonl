@@ -1,0 +1,34 @@
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mApp dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mPublic {/}:[39m[38;5;3m +15ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/health, GET} route[39m[38;5;3m +2ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/metrics, GET} route[39m[38;5;3m +4ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/login, POST} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RoutesResolver] [39m[32mConsoleApi {/api}:[39m[38;5;3m +0ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/sky, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/search, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/compare, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/night/:id/review, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/score, GET} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/night/:id, GET} route[39m[38;5;3m +1ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/night/:id/events, GET} route[39m[38;5;3m +4ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[RouterExplorer] [39m[32mMapped {/api/night/:id, POST} route[39m[38;5;3m +0ms[39m
+[32m[Nest] 3842  - [39m12/31/2026, 8:59:50 AM [32m    LOG[39m [38;5;3m[NestApplication] [39m[32mNest application successfully started[39m[38;5;3m +1ms[39m
+{"request":"8da27d9b-7d4f-41c6-84d0-7676d6d2811d","node":"east","method":"POST","path":"/login","status":201,"seconds":0.098233384}
+{"request":"3d2a2f10-b300-42e8-9d3a-014889eeb442","node":"east","method":"GET","path":"/api/night/meridian","status":200,"seconds":0.022862783}
+{"request":"ac1a259d-8dd3-410f-9268-a8f3c29aa0f9","node":"east","method":"POST","path":"/api/night/meridian","status":201,"seconds":0.038667971}
+{"request":"53fb0fb8-da1e-4be1-baf9-2af0c9d8aa99","node":"east","method":"POST","path":"/api/night/meridian","status":201,"seconds":0.011310841}
+{"request":"52dad976-5f25-4be8-8c49-6b5708948839","node":"east","method":"POST","path":"/api/night/meridian","status":201,"seconds":0.010917913}
+{"request":"d5cdfd3e-28c0-4f23-8b97-3d3602021208","node":"east","method":"POST","path":"/api/night/meridian","status":201,"seconds":0.008879304}
+{"request":"66ab37e4-7c31-44ca-ab81-a698f87e3aa1","node":"east","method":"GET","path":"/api/night/meridian/events","status":200,"seconds":0.00483083}
+Cache offline
+Cache offline
+{"request":"b6cfffb2-7b6c-4692-9a72-4249c2c83d99","node":"east","method":"POST","path":"/login","status":201,"seconds":0.079885367}
+Cache offline
+{"request":"a5240b01-a142-4fe6-a2a0-a7bcb8232736","node":"east","method":"GET","path":"/api/sky","status":200,"seconds":0.001854591}
+Cache offline
+{"request":"7d90c274-3313-433a-be89-f2d082defc8e","node":"east","method":"GET","path":"/api/night/trial-1798707595172","status":200,"seconds":0.005385017}
+{"request":"7545c6d3-4901-4e02-b912-7f0e03046dc3","node":"east","method":"POST","path":"/api/night/trial-1798707595172","status":201,"seconds":0.009877726}
+{"request":"062544fd-1596-41a1-8451-ca4000955ba8","node":"east","method":"POST","path":"/api/night/trial-1798707595172","status":201,"seconds":0.008077365}
+{"request":"160e753d-adb3-4668-b087-ad5e383adb98","node":"east","method":"POST","path":"/api/night/trial-1798707595172","status":201,"seconds":0.008119017}
+{"request":"f2cb2d97-fa8f-4027-9c70-3f9306b3da4f","node":"east","method":"POST","path":"/api/night/trial-1798707595172","status":201,"seconds":0.007884855}

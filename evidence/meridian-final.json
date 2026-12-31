@@ -1,0 +1,257 @@
+{
+  "campaign": "meridian",
+  "version": 9,
+  "phase": "Sealed",
+  "sites": [
+    "Bannu",
+    "Dadu",
+    "Gul",
+    "Jhelum",
+    "Kaghan"
+  ],
+  "reports": [
+    {
+      "station": "Bannu",
+      "kind": "MISS",
+      "revision": 1
+    },
+    {
+      "station": "Dadu",
+      "kind": "HIT",
+      "revision": 1,
+      "start": -1490,
+      "end": 10
+    },
+    {
+      "station": "Jhelum",
+      "kind": "HIT",
+      "revision": 1,
+      "start": -140,
+      "end": 1340
+    },
+    {
+      "station": "Kaghan",
+      "kind": "MISS",
+      "revision": 1
+    },
+    {
+      "station": "Gul",
+      "kind": "HIT",
+      "revision": 2,
+      "start": -1325,
+      "end": 1175
+    }
+  ],
+  "posterior": [
+    {
+      "id": "H4",
+      "centre": 0,
+      "radius": 10,
+      "weight": 22,
+      "log": 2.9850289167707187,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.9775530599495109
+        },
+        {
+          "station": "Jhelum",
+          "likelihood": 0.9775530599495109
+        },
+        {
+          "station": "Kaghan",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Gul",
+          "likelihood": 0.98
+        }
+      ],
+      "p": 0.9982154691919074
+    },
+    {
+      "id": "H5",
+      "centre": 2,
+      "radius": 8,
+      "weight": 14,
+      "log": -3.4979015050829654,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Jhelum",
+          "likelihood": 0.8384270456254469
+        },
+        {
+          "station": "Kaghan",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Gul",
+          "likelihood": 0.13421628577254413
+        }
+      ],
+      "p": 0.0015265934230644128
+    },
+    {
+      "id": "H1",
+      "centre": -7,
+      "radius": 6,
+      "weight": 12,
+      "log": -5.40474748302085,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.9751122296088287
+        },
+        {
+          "station": "Jhelum",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Kaghan",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Gul",
+          "likelihood": 0.02
+        }
+      ],
+      "p": 0.00022677266347928698
+    },
+    {
+      "id": "H3",
+      "centre": -2,
+      "radius": 7,
+      "weight": 18,
+      "log": -7.5630120768020594,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.10458786919901349
+        },
+        {
+          "station": "Jhelum",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Kaghan",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Gul",
+          "likelihood": 0.0143611633226382
+        }
+      ],
+      "p": 0.00002619800962608998
+    },
+    {
+      "id": "H7",
+      "centre": 8,
+      "radius": 6,
+      "weight": 7,
+      "log": -9.833064281864164,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Jhelum",
+          "likelihood": 0.9775530599495109
+        },
+        {
+          "station": "Kaghan",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Gul",
+          "likelihood": 0.02
+        }
+      ],
+      "p": 0.0000027064321951604903
+    },
+    {
+      "id": "H2",
+      "centre": -5,
+      "radius": 9,
+      "weight": 16,
+      "log": -10.01321541056907,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.08709744694533458
+        },
+        {
+          "station": "Jhelum",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Kaghan",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Gul",
+          "likelihood": 0.08201708438031474
+        }
+      ],
+      "p": 0.000002260260575755072
+    },
+    {
+      "id": "H6",
+      "centre": 6,
+      "radius": 7,
+      "weight": 11,
+      "log": -21.69180886001048,
+      "factors": [
+        {
+          "station": "Bannu",
+          "likelihood": 0.98
+        },
+        {
+          "station": "Dadu",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Jhelum",
+          "likelihood": 0.7670312714555452
+        },
+        {
+          "station": "Kaghan",
+          "likelihood": 0.02
+        },
+        {
+          "station": "Gul",
+          "likelihood": 1.1478239628118238e-7
+        }
+      ],
+      "p": 1.9151809732560673e-11
+    }
+  ]
+}

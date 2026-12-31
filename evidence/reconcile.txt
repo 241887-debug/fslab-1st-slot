@@ -1,0 +1,2 @@
+healthy|100|100
+interrupted|100|100

@@ -1,0 +1,15 @@
+After Dadu (version 4): H4 0.601428, H1 0.327232, H3 0.052647; verdict Inconclusive
+Sealed (version 9): H4 0.998215, H5 0.001527, H1 0.000227; verdict H4
+Bannu MISS v1 
+Dadu HIT v1 local -1490..10 network -1490..10
+Jhelum HIT v1 local -140..1340 network -240..1240
+Kaghan MISS v1 
+Gul HIT v2 local -1325..1175 network -1375..1125
+Best: Bannu,Chitral,Dadu,Jhelum,Kaghan cost 14 score 0.364392084 feasible plans 996
+Meridian selection score 0.357878291
+Decreasing-forecast policy: Astore,Chitral,Eagle,Kaghan cost 14 score 0.277970215
+Budget 15: Bannu,Chitral,Dadu,Jhelum,Kaghan cost 14 score 0.364392084 gain 0.000000000
+Without Bannu: Chitral,Dadu,Gul,Jhelum,Kaghan score 0.360123766
+Sites above 70%: Astore 0.920, Bannu 0.851, Chitral 0.869, Dadu 0.774, Eagle 0.930, Fateh 0.776, Kaghan 0.852
+All CLOUD: H4 0.220000, H3 0.180000, H2 0.160000
+Constant forecast 0.5200 selects Bannu,Dadu,Gul,Indus,Jhelum cost 13
